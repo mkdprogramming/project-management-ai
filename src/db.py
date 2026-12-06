@@ -3,7 +3,7 @@ from the PM_DB env var (never at import), so tests can use a temp DB."""
 import os, sqlite3
 
 def db_path():
-    return os.getenv("PM_DB", os.path.join(os.path.dirname(__file__), "..", "data", "pm.db"))
+            return os.getenv("PM_DB", "/tmp/pm.db")
 
 def connect():
     path = db_path()
